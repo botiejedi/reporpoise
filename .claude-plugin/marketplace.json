@@ -1,0 +1,17 @@
+{
+  "$schema": "https://anthropic.com/claude-code/marketplace.schema.json",
+  "name": "reporpoise",
+  "description": "Reuse before rewrite — find existing GitHub solutions and vet their design fit before building.",
+  "owner": {
+    "name": "botiejedi",
+    "url": "https://github.com/botiejedi"
+  },
+  "plugins": [
+    {
+      "name": "reporpoise",
+      "description": "Search GitHub for existing code before planning (/reporpoise), then review a candidate's design fit (/reporpoise-review).",
+      "source": "./",
+      "category": "productivity"
+    }
+  ]
+}

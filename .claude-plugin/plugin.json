@@ -1,0 +1,9 @@
+{
+  "name": "reporpoise",
+  "version": "1.0.0",
+  "description": "Reuse before rewrite. Search GitHub for existing solutions before planning (/reporpoise), then review whether a candidate's design fits the idea (/reporpoise-review).",
+  "author": {
+    "name": "botiejedi",
+    "url": "https://github.com/botiejedi"
+  }
+}
